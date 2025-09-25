@@ -1,0 +1,99 @@
+Normalized data result:
+Feature: Cement (component 1)(kg in a m^3 mixture)
+  m: 8.576263
+  b: 36.971919
+  train R²: 0.265459
+  test R²: -0.231316
+  MSE: 203.523457
+Feature: Blast Furnace Slag (component 2)(kg in a m^3 mixture)
+  m: 2.622199
+  b: 36.971919
+  train R²: 0.024816
+  test R²: -0.419544
+  MSE: 270.199815
+Feature: Fly Ash (component 3)(kg in a m^3 mixture)
+  m: -3.425112
+  b: 36.971919
+  train R²: 0.042340
+  test R²: -0.758017
+  MSE: 265.344349
+Feature: Water  (component 4)(kg in a m^3 mixture)
+  m: -4.585742
+  b: 36.971919
+  train R²: 0.075896
+  test R²: -0.195515
+  MSE: 256.046712
+Feature: Superplasticizer (component 5)(kg in a m^3 mixture)
+  m: 5.276662
+  b: 36.971919
+  train R²: 0.100489
+  test R²: 0.101524
+  MSE: 249.232578
+Feature: Coarse Aggregate  (component 6)(kg in a m^3 mixture)
+  m: -2.128431
+  b: 36.971919
+  train R²: 0.016350
+  test R²: -0.267288
+  MSE: 272.545526
+Feature: Fine Aggregate (component 7)(kg in a m^3 mixture)
+  m: -2.507777
+  b: 36.971919
+  train R²: 0.022698
+  test R²: -0.300776
+  MSE: 270.786799
+Feature: Age (day)
+  m: 5.821532
+  b: 36.971919
+  train R²: 0.122314
+  test R²: -0.370539
+  MSE: 243.185511
+----------------------------------------------------------------------
+Original data result:
+Feature: Cement (component 1)(kg in a m^3 mixture)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
+Feature: Blast Furnace Slag (component 2)(kg in a m^3 mixture)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
+Feature: Fly Ash (component 3)(kg in a m^3 mixture)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
+Feature: Water  (component 4)(kg in a m^3 mixture)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
+Feature: Superplasticizer (component 5)(kg in a m^3 mixture)
+  m: 0.917318
+  b: 30.497202
+  train R²: 0.100227
+  test R²: 0.121582
+  MSE: 249.305273
+Feature: Coarse Aggregate  (component 6)(kg in a m^3 mixture)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
+Feature: Fine Aggregate (component 7)(kg in a m^3 mixture)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
+Feature: Age (day)
+  m: nan
+  b: nan
+  train R²: nan
+  test R²: nan
+  MSE: nan
