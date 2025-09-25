@@ -1,4 +1,3 @@
-
 import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler, MinMaxScaler
@@ -115,7 +114,7 @@ results_original = train_univariate_models(
     y_train, 
     y_test, 
     feature_names,
-    learning_rate=0.001,  
+    learning_rate=0.00001,  
     n_iterations=5000
 )
 
