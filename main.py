@@ -15,8 +15,8 @@ class UnivariateLinearRegression:
         """Fit Model using Gradient Descent"""
         n_samples = len(x)
 
-        self.m = 1
-        self.b = 1
+        self.m = 0
+        self.b = np.mean(y)
         for i in range(self.n_iterations):
             m_gradient = 0
             b_gradient = 0
@@ -241,6 +241,7 @@ def save_results_to_excel(results_standardized,
     for key in multivariate_original.keys():
         if key.startswith('weight_'):
             feature_name = key.replace('weight_', '')
+            p_value_key = f'p_value_{feature_name}'
             multivariate_table_orig.append({
                 'Parameter': feature_name,
                 'Value': multivariate_original[key],
@@ -373,13 +374,13 @@ results_standardized, loss_histories_standardized = train_univariate_models(
 )
 
 results_original, loss_histories_original = train_univariate_models(
-    x_train_original, 
-    x_test_original, 
-    y_train, 
-    y_test, 
+    x_train_original,
+    x_test_original,
+    y_train,
+    y_test,
     feature_names,
-    learning_rate=0.000001,  
-    n_iterations=5000
+    learning_rate=0.000001,
+    n_iterations=10000  
 )
 
 multivariate_standardized, multivariate_loss_std = train_multivariate_model(
